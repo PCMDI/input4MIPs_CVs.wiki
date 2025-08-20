@@ -11,8 +11,8 @@ These datasets have their identities associated with the ESGF project, e.g., `in
 | `CEDS-CMIP-2025-04-18`, `CEDS-CMIP-2025-04-18-supplemental` | CMIP | 10.5281/zenodo.15127476 |
 | `CR-CMIP-1-0-0` | CMIP | 10.5281/zenodo.14892947 |
 | `DRES-CMIP-BB4CMIP7-2-0`, `DRES-CMIP-BB4CMIP7-2-1` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7/2524040 |
-| `FZJ-CMIP-ozone-1-0` | CMIP | ? |
-| `FZJ-CMIP-nitrogen-1-0` | CMIP | ? |
+| `FZJ-CMIP-ozone-1-0` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7/2584173 |
+| `FZJ-CMIP-nitrogen-1-0` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7/2584172 |
 | `PCMDI-AMIP-1-1-10` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7/2575015 |
 | `PIK-CMIP-1-0-0` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7/2583900 |
 | `SOLARIS-HEPPA-CMIP-4-6` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7/2522675 |
