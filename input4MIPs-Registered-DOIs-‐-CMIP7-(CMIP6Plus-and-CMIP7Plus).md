@@ -40,6 +40,7 @@ These datasets have their identities associated with the ESGF project, e.g., `in
 | -- | --| -- |
 | `UOEXETER-CMIP-1-3-1` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7/2522673 |
 | `PCMDI-AMIP-1-1-9` | CMIP | 10.25981/ESGF.input4MIPs.CMIP6Plus/2583903 |
+| `UReading-CCMI-1-1` | CMIP | ? |
 | ? | ? |
 
 @jitendra-kumar, @znichollscr
