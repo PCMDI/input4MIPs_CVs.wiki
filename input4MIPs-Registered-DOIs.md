@@ -30,9 +30,9 @@ These datasets have their identities associated with the ESGF project, e.g., `in
 
 | source_id | target MIP | DOI |
 | -- | --| -- |
-| `PCMDI-AMIP-ERSST5-1-0` | CMIP | ? |
-| `PCMDI-AMIP-Had1p1` | CMIP | ? |
-| `PCMDI-AMIP-OI2p1-1-0` | CMIP | ? |
+| `PCMDI-AMIP-ERSST5-1-0` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7Plus/2584105 |
+| `PCMDI-AMIP-Had1p1` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7Plus/2584106 |
+| `PCMDI-AMIP-OI2p1-1-0` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7Plus/2584107 |
 
 ## Next, DOIs minted for `mip_era=CMIP6Plus` (prototype CMIP7) datasets:
 
