@@ -25,6 +25,7 @@ These datasets have their identities associated with the ESGF project, e.g., `in
 | -- | --| -- |
 | `ImperialCollege-3-0` | C4MIP, CMIP | 10.25981/ESGF.input4MIPs.CMIP7/2583902 |
 | `UCLA-1-0-1` (also `UCLA-1-0`, `UCLA-1-0-2`) | AerChemMIP2 | 10.25981/ESGF.input4MIPs.CMIP6Plus/2583904 |
+| ? | ? | ? |
 
 ## Next, DOIs minted for `mip_era=CMIP7Plus` (prototype) datasets:
 
@@ -33,6 +34,7 @@ These datasets have their identities associated with the ESGF project, e.g., `in
 | `PCMDI-AMIP-ERSST5-1-0` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7Plus/2584105 |
 | `PCMDI-AMIP-Had1p1` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7Plus/2584106 |
 | `PCMDI-AMIP-OI2p1-1-0` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7Plus/2584107 |
+| ? | ? | ? |
 
 ## Next, DOIs minted for `mip_era=CMIP6Plus` (prototype CMIP7) datasets:
 
@@ -41,6 +43,6 @@ These datasets have their identities associated with the ESGF project, e.g., `in
 | `UOEXETER-CMIP-1-3-1` | CMIP | 10.25981/ESGF.input4MIPs.CMIP7/2522673 |
 | `PCMDI-AMIP-1-1-9` | CMIP | 10.25981/ESGF.input4MIPs.CMIP6Plus/2583903 |
 | `UReading-CCMI-1-1` | CMIP | 10.25981/ESGF.input4MIPs.CMIP6Plus/2584278 |
-| ? | ? |
+| ? | ? | ? |
 
 @jitendra-kumar, @znichollscr
